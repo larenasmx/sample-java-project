@@ -4,7 +4,7 @@ The following was discovered as part of building this project:
 * The original package name 'com.github-fast.demo' is invalid and this project uses 'com.github_fast.demo' instead.
 
 # Getting Started
-
+#Change in GIT
 ### Reference Documentation
 For further reference, please consider the following sections:
 
